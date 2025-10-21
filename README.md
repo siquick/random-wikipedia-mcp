@@ -1,7 +1,7 @@
 mcp-chrome
 =========
 
-This small project runs a Python script that uses an MCP (Model Control Plane) Chrome DevTools bridge together with the `dspy` library to visit a random Wikipedia page and summarize it.
+This small project runs a Python script that uses an MCP Chrome DevTools server together with the `dspy` library to visit a random Wikipedia page and summarize it.
 
 What the script does
 
