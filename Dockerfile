@@ -6,9 +6,9 @@ WORKDIR /app
 
 # Install system deps needed for typical packages and chrome usage
 RUN apt-get update \
-     && apt-get install -y --no-install-recommends \
-         curl ca-certificates build-essential nodejs npm \
-     && rm -rf /var/lib/apt/lists/*
+	&& apt-get install -y --no-install-recommends \
+	curl ca-certificates build-essential nodejs npm \
+	&& rm -rf /var/lib/apt/lists/*
 
 # Copy project files
 COPY pyproject.toml README.md main.py /app/
